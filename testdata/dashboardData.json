@@ -1,0 +1,62 @@
+{
+  "credentials": {
+    "username": "admin",
+    "password": "password123"
+  },
+  "loginValidation": {
+    "loginURL": "https://animated-gingersnap-8cf7f2.netlify.app/",
+    "pageTitle": "Vite + React + TS"
+  },
+ 
+  "testCases": [
+    {
+      "id": "TC01",
+      "description": "Verify 'Implement user authentication' is in To Do with tags Feature, High Priority",
+      "project": "Web Application",
+      "task": "Implement user authentication",
+      "column": "To Do",
+      "tags": ["Feature", "High Priority"]
+    },
+    {
+      "id": "TC02",
+      "description": "Verify 'Fix navigation bug' is in To Do with tag Bug",
+      "project": "Web Application",
+      "task": "Fix navigation bug",
+      "column": "To Do",
+      "tags": ["Bug"]
+    },
+    {
+      "id": "TC03",
+      "description": "Verify 'Design system updates' is in In Progress with tag Design",
+      "project": "Web Application",
+      "task": "Design system updates",
+      "column": "In Progress",
+      "tags": ["Design"]
+     },
+    {
+      "id": "TC04",
+      "description": "Verify 'Push notification system' is in To Do with tag Feature",
+      "project": "Mobile Application",
+      "task": "Push notification system",
+      "column": "To Do",
+      "tags": ["Feature"]
+    },
+    {
+      "id": "TC05",
+      "description": "Verify 'Offline mode' is in In Progress with tags Feature, High Priority",
+      "project": "Mobile Application",
+      "task": "Offline mode",
+      "column": "In Progress",
+      "tags": ["Feature", "High Priority"]
+    },
+    {
+      "id": "TC06",
+      "description": "Verify 'App icon design' is in Done with tag Design",
+      "project": "Mobile Application",
+      "task": "App icon design",
+      "column": "Done",
+      "tags": ["Design"]
+    }
+  ]
+}
+
